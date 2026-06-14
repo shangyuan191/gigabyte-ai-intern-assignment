@@ -1,0 +1,138 @@
+[
+  {
+    "id": 0,
+    "section": "作業系統 / Operating System",
+    "key": "operating_system",
+    "value": "Windows 11 Pro, Windows 11 Home, UEFI Shell OS. GIGABYTE recommends Windows 11 Pro for business.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 作業系統 / Operating System\nKey: operating_system\nSpecification: Windows 11 Pro, Windows 11 Home, UEFI Shell OS. GIGABYTE recommends Windows 11 Pro for business.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 1,
+    "section": "中央處理器 / CPU",
+    "key": "cpu",
+    "value": "Intel Core Ultra 9 Processor 275HX with 36MB cache, up to 5.4 GHz, 24 cores, and 24 threads.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 中央處理器 / CPU\nKey: cpu\nSpecification: Intel Core Ultra 9 Processor 275HX with 36MB cache, up to 5.4 GHz, 24 cores, and 24 threads.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 2,
+    "section": "顯示晶片 / GPU",
+    "key": "gpu",
+    "value": "NVIDIA GeForce RTX 5090 Laptop GPU with 24GB GDDR7. It supports 175W Maximum Graphics Power with Dynamic Boost. AI Boost is 1797 MHz, consisting of 1597 MHz Boost Clock plus 200 MHz OC. Performance may vary by scenario.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 顯示晶片 / GPU\nKey: gpu\nSpecification: NVIDIA GeForce RTX 5090 Laptop GPU with 24GB GDDR7. It supports 175W Maximum Graphics Power with Dynamic Boost. AI Boost is 1797 MHz, consisting of 1597 MHz Boost Clock plus 200 MHz OC. Performance may vary by scenario.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 3,
+    "section": "顯示器 / Display",
+    "key": "display",
+    "value": "16-inch 16:10 OLED WQXGA display with 2560 x 1600 resolution, 240Hz refresh rate, 1ms response time, DCI-P3 100%, 500 nits peak brightness, and 1,000,000:1 contrast ratio. It supports NVIDIA G-SYNC, NVIDIA Advanced Optimus, VESA DisplayHDR True Black 500, VESA ClearMR 10000, Pantone Validated, TÜV Rheinland Low Blue Light, and Dolby Vision.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 顯示器 / Display\nKey: display\nSpecification: 16-inch 16:10 OLED WQXGA display with 2560 x 1600 resolution, 240Hz refresh rate, 1ms response time, DCI-P3 100%, 500 nits peak brightness, and 1,000,000:1 contrast ratio. It supports NVIDIA G-SYNC, NVIDIA Advanced Optimus, VESA DisplayHDR True Black 500, VESA ClearMR 10000, Pantone Validated, TÜV Rheinland Low Blue Light, and Dolby Vision.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 4,
+    "section": "記憶體 / Memory",
+    "key": "memory",
+    "value": "Up to 64GB DDR5 5600MHz memory. The laptop has 2 SO-DIMM sockets for expansion.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 記憶體 / Memory\nKey: memory\nSpecification: Up to 64GB DDR5 5600MHz memory. The laptop has 2 SO-DIMM sockets for expansion.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 5,
+    "section": "儲存裝置 / Storage",
+    "key": "storage",
+    "value": "Storage includes 1 PCIe Gen5 M.2 slot and 1 PCIe Gen4x4 M.2 slot. It supports up to 4TB PCIe NVMe M.2 SSD. Storage capacity may differ by country and region.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 儲存裝置 / Storage\nKey: storage\nSpecification: Storage includes 1 PCIe Gen5 M.2 slot and 1 PCIe Gen4x4 M.2 slot. It supports up to 4TB PCIe NVMe M.2 SSD. Storage capacity may differ by country and region.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 6,
+    "section": "鍵盤種類 / Keyboard",
+    "key": "keyboard",
+    "value": "3-zone RGB backlit keyboard with up to 1.7mm key travel and N-Key support.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 鍵盤種類 / Keyboard\nKey: keyboard\nSpecification: 3-zone RGB backlit keyboard with up to 1.7mm key travel and N-Key support.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 7,
+    "section": "連接埠 / Ports",
+    "key": "ports",
+    "value": "Left side ports: 1 DC in, 1 RJ-45, 1 HDMI 2.1, 1 Type-A USB 3.2 Gen2, and 1 Type-C with Thunderbolt 5 supporting USB4, DisplayPort 2.1, and Power Delivery 3.0. Right side ports: 1 Type-A USB 3.2 Gen2, 1 Type-C with Thunderbolt 4 supporting USB4, DisplayPort 1.4, and Power Delivery 3.0, 1 MicroSD UHS-II, and 1 audio jack supporting microphone/headphone combo.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 連接埠 / Ports\nKey: ports\nSpecification: Left side ports: 1 DC in, 1 RJ-45, 1 HDMI 2.1, 1 Type-A USB 3.2 Gen2, and 1 Type-C with Thunderbolt 5 supporting USB4, DisplayPort 2.1, and Power Delivery 3.0. Right side ports: 1 Type-A USB 3.2 Gen2, 1 Type-C with Thunderbolt 4 supporting USB4, DisplayPort 1.4, and Power Delivery 3.0, 1 MicroSD UHS-II, and 1 audio jack supporting microphone/headphone combo.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 8,
+    "section": "音效 / Audio",
+    "key": "audio",
+    "value": "Audio system includes 4 speakers with 2W each, microphone, Dolby Atmos, and Smart Amp Technology.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 音效 / Audio\nKey: audio\nSpecification: Audio system includes 4 speakers with 2W each, microphone, Dolby Atmos, and Smart Amp Technology.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 9,
+    "section": "通訊 / Connectivity",
+    "key": "connectivity",
+    "value": "Connectivity includes Wi-Fi 7 using 802.11be 2x2, 1G LAN, and Bluetooth v5.4.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 通訊 / Connectivity\nKey: connectivity\nSpecification: Connectivity includes Wi-Fi 7 using 802.11be 2x2, 1G LAN, and Bluetooth v5.4.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 10,
+    "section": "視訊鏡頭 / Webcam",
+    "key": "webcam",
+    "value": "FHD 1080p IR Webcam with built-in array microphone. It supports Windows Hello Face Authentication.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 視訊鏡頭 / Webcam\nKey: webcam\nSpecification: FHD 1080p IR Webcam with built-in array microphone. It supports Windows Hello Face Authentication.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 11,
+    "section": "安全裝置 / Security",
+    "key": "security",
+    "value": "Firmware-based TPM with support for Intel Platform Trust Technology, also known as Intel PTT.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 安全裝置 / Security\nKey: security\nSpecification: Firmware-based TPM with support for Intel Platform Trust Technology, also known as Intel PTT.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 12,
+    "section": "電池 / Battery",
+    "key": "battery",
+    "value": "Li-ion 99Wh battery.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 電池 / Battery\nKey: battery\nSpecification: Li-ion 99Wh battery.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 13,
+    "section": "變壓器 / Adapter",
+    "key": "adapter",
+    "value": "330W AC Adapter.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 變壓器 / Adapter\nKey: adapter\nSpecification: 330W AC Adapter.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 14,
+    "section": "尺寸 / Dimensions",
+    "key": "dimensions",
+    "value": "357 x 254 x 23 to 29.9 mm. Dimensions may vary according to configuration, manufacturing process, and measurement method.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 尺寸 / Dimensions\nKey: dimensions\nSpecification: 357 x 254 x 23 to 29.9 mm. Dimensions may vary according to configuration, manufacturing process, and measurement method.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 15,
+    "section": "重量 / Weight",
+    "key": "weight",
+    "value": "Approximately 2.5 kg. Weight may vary according to configuration, manufacturing process, and measurement method.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 重量 / Weight\nKey: weight\nSpecification: Approximately 2.5 kg. Weight may vary according to configuration, manufacturing process, and measurement method.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  },
+  {
+    "id": 16,
+    "section": "顏色 / Color",
+    "key": "color",
+    "value": "Dark Tide.",
+    "source": "GIGABYTE AORUS MASTER 16 AM6H product specification page",
+    "chunk_text": "Product: GIGABYTE AORUS MASTER 16 AM6H\nSection: 顏色 / Color\nKey: color\nSpecification: Dark Tide.\nSource: GIGABYTE AORUS MASTER 16 AM6H product specification page"
+  }
+]

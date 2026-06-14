@@ -1,0 +1,9 @@
+﻿question,top1_section,top1_key,top1_score,answer,ttft_sec,total_time_sec,output_tokens,tps_tokens_per_sec
+Does this laptop support Thunderbolt 5?,連接埠 / Ports,ports,0.9763,"Yes, it supports Thunderbolt 5.",0.216,0.408,9,22.05
+這台筆電支援 Thunderbolt 5 嗎？,連接埠 / Ports,ports,1.0018,是的，這台筆電支援 Thunderbolt 5。,0.341,0.615,13,21.13
+What GPU does this laptop use?,顯示晶片 / GPU,gpu,1.0015,NVIDIA GeForce RTX 5090 Laptop GPU,0.288,0.539,12,22.25
+這台筆電的螢幕更新率是多少？,顯示器 / Display,display,0.8369,240Hz,0.304,0.391,4,10.22
+Does this laptop support Wi-Fi 7?,通訊 / Connectivity,connectivity,0.9829,"Yes, it supports Wi-Fi 7 using 802.11be 2x2.",0.299,0.741,22,29.69
+這台筆電有幾個記憶體插槽？,記憶體 / Memory,memory,0.8607,2 SO-DIMM sockets,0.307,0.437,6,13.72
+What is the maximum memory capacity?,記憶體 / Memory,memory,0.9685,64GB DDR5 5600MHz,0.223,0.455,11,24.15
+這台筆電支援幾個 SSD 插槽？,儲存裝置 / Storage,storage,0.9891,1 PCIe Gen5 M.2 slot and 1 PCIe Gen4x4 M.2 slot,0.342,0.748,20,26.75
