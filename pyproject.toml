@@ -1,7 +1,11 @@
 [project]
-name = "assignment"
+name = "gigabyte-ai-intern-assignment"
 version = "0.1.0"
-description = "Add your description here"
+description = "A lightweight pure-Python RAG system for GIGABYTE AORUS MASTER 16 AM6H specification QA under a 4GB VRAM constraint."
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "numpy>=2.4.6",
+    "requests>=2.34.2",
+    "sentence-transformers>=5.5.1",
+]
