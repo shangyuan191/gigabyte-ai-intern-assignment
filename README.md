@@ -273,14 +273,39 @@ Model comparison:
 | 7B models         | Higher quality but not suitable for the 4GB VRAM requirement |
 
 ---
+# Prerequisites
 
-# Environment Setup
+This project requires:
+
+- Python 3.11+
+- uv
+- llama.cpp
 
 ## Install uv
 
 ```bash
 pip install uv
 ```
+
+## Install llama.cpp (Windows)
+
+```powershell
+winget install llama.cpp
+```
+
+Verify installation:
+
+```bash
+python --version
+uv --version
+llama-server --help
+```
+
+This project was tested with a recent version of llama.cpp that supports the `-hf` option for directly downloading GGUF models from Hugging Face.
+
+
+# Environment Setup
+
 
 ## Install Dependencies
 
@@ -374,15 +399,22 @@ data/benchmark_results.csv
 
 ## Benchmark Summary
 
-| Metric                   | Result           |
-| ------------------------ | ---------------- |
-| Total Questions          | 8 questions      |
-| Top-1 Retrieval Accuracy | 8 / 8 = 100%     |
-| QA Accuracy              | 8 / 8 = 100%     |
-| Average TTFT             | 0.290 sec        |
-| Average Total Time       | 0.542 sec        |
-| Average Output Tokens    | 12.12 tokens     |
-| Average TPS              | 21.25 tokens/sec |
+Two benchmark scenarios were evaluated:
+
+1. Warm Run: repeated execution after the llama.cpp server and retrieval pipeline were already initialized.
+2. Cold Run: execution from a freshly cloned repository following the README setup procedure.
+
+| Metric | Warm Run | Cold Run |
+|----------|----------|----------|
+| Total Questions | 8 | 8 |
+| Top-1 Retrieval Accuracy | 100% | 100% |
+| QA Accuracy | 100% | 100% |
+| Average TTFT | 0.290 sec | 2.287 sec |
+| Average Total Time | 0.542 sec | 2.526 sec |
+| Average Output Tokens | 12.12 tokens | 12.12 tokens |
+| Average TPS | 21.25 tokens/sec | 6.80 tokens/sec |
+
+The warm run reflects steady-state serving performance, while the cold run includes initialization overhead and represents a first-time user experience.
 
 ---
 
@@ -431,14 +463,16 @@ The benchmark measures streaming generation performance.
 
 Definitions:
 
-| Metric        | Meaning                                 | Unit       |
-| ------------- | --------------------------------------- | ---------- |
-| TTFT          | Time To First Token                     | seconds    |
-| Total Time    | Total generation time                   | seconds    |
-| Output Tokens | Number of streamed output chunks/tokens | tokens     |
-| TPS           | Tokens Per Second                       | tokens/sec |
+| Metric | Meaning | Unit |
+|----------|----------|----------|
+| TTFT | Time To First Token | seconds |
+| Total Time | Total generation time | seconds |
+| Output Tokens | Number of streamed output chunks/tokens | tokens |
+| TPS | Tokens Per Second | tokens/sec |
 
-The measured average performance is:
+Observed latency:
+
+### Warm Run
 
 ```text
 Average TTFT: 0.290 sec
@@ -447,7 +481,23 @@ Average Output Tokens: 12.12 tokens
 Average TPS: 21.25 tokens/sec
 ```
 
-Latency values may vary slightly across runs depending on system load and llama.cpp server warm-up status.
+### Cold Run
+
+```text
+Average TTFT: 2.287 sec
+Average Total Time: 2.526 sec
+Average Output Tokens: 12.12 tokens
+Average TPS: 6.80 tokens/sec
+```
+
+Latency may vary depending on:
+
+- llama.cpp server warm-up status
+- CPU/GPU utilization
+- operating system scheduling
+- background processes
+
+The warm run represents steady-state inference performance, while the cold run reflects the first execution after environment setup.
 
 ---
 
@@ -490,11 +540,18 @@ The system satisfies the assignment requirements:
 * TTFT and TPS measurement
 * 4GB VRAM-compatible quantized SLM deployment
 
-Final benchmark result:
+Final benchmark results:
 
 ```text
 Top-1 Retrieval Accuracy: 100%
 QA Accuracy: 100%
+
+Warm Run:
 Average TTFT: 0.290 sec
 Average TPS: 21.25 tokens/sec
+
+Cold Run:
+Average TTFT: 2.287 sec
+Average TPS: 6.80 tokens/sec
+
 ```
